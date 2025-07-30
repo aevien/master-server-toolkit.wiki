@@ -6,7 +6,7 @@ MST functions as a multifunctional flexible system that empowers developers to c
 
 The main structure of MST projects follows a consistent pattern that has proven effective across diverse multiplayer implementations. While MST includes numerous specialized modules for various use cases, most projects rely on five core modules that form the backbone of multiplayer functionality. These modules work together to handle the essential aspects of user management, server coordination, and game session orchestration.
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5aaafa13-ce64-4396-afbe-2f1f3923afba" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/5aaafa13-ce64-4396-afbe-2f1f3923afba" />
 
 ## Core Modules and Their Interconnected Roles
 
@@ -14,19 +14,19 @@ Understanding how these modules interact requires recognizing that multiplayer g
 
 **AuthModule serves as the foundation** for all user interactions within the system. This module handles the complete authentication lifecycle, from initial user registration through session management and security validation. The authentication logic encompasses not only basic login functionality but also the complex security considerations required for protecting user accounts and preventing unauthorized access. The module contains comprehensive methods for database interaction, ensuring that user credentials remain secure while providing efficient access patterns for high-traffic scenarios.
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/09f4b1a3-f325-49f9-9011-470ea1ba4839" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/09f4b1a3-f325-49f9-9011-470ea1ba4839" />
 
 The authentication process involves multiple security layers, including password hashing, session token management, and integration capabilities with external authentication providers. This comprehensive approach ensures that games built with MST can meet modern security standards while providing smooth user experiences. The module also handles edge cases such as concurrent login attempts, password recovery workflows, and account suspension mechanisms.
 
 **ProfilesModule manages the dynamic aspects** of user data that define each player's experience within the game world. This module goes far beyond simple data storage by implementing automatic synchronization between servers and clients whenever profile information changes. The synchronization mechanism ensures that player progress, achievements, preferences, and social connections remain consistent across all devices and sessions.
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/9754de9d-faa0-4c80-a41a-bdaa2ca89ecf" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/9754de9d-faa0-4c80-a41a-bdaa2ca89ecf" />
 
 This real-time synchronization capability represents one of MST's most powerful features, as it eliminates the complexity that developers typically face when implementing cross-platform data consistency. The module handles conflict resolution when simultaneous updates occur, manages data validation to prevent corruption, and optimizes network traffic to minimize bandwidth usage while maintaining responsiveness.
 
 **MatchmakerModule orchestrates the process** of connecting players with appropriate game sessions. While the default implementation provides basic server filtering and selection logic, the module's architecture supports extensive customization for sophisticated matchmaking algorithms. The matchmaking process involves analyzing player preferences, skill levels, geographic location, and game mode requirements to identify optimal server assignments.
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/15248d25-99f3-4708-89e2-688ca9056095" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/15248d25-99f3-4708-89e2-688ca9056095" />
 
 The module's flexibility allows developers to implement complex matchmaking strategies such as skill-based matching, region-based optimization, or custom algorithms that consider multiple factors simultaneously. This extensibility ensures that games can provide balanced and engaging experiences regardless of their specific competitive requirements.
 
@@ -34,7 +34,7 @@ The module's flexibility allows developers to implement complex matchmaking stra
 
 The module responds to commands from both client requests and automated systems, ensuring that new game servers become available precisely when needed. This responsive approach minimizes resource waste while guaranteeing that players can access game sessions without excessive waiting times.
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7879389e-b7a3-4ac7-a452-6c2aa8f776c8" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/7879389e-b7a3-4ac7-a452-6c2aa8f776c8" />
 
 **RoomsModule maintains comprehensive tracking** of all active game servers operating worldwide within the MST ecosystem. This module stores critical metadata about each server instance, including current player populations, active game scenes, room properties, and availability status. The centralized tracking capability enables efficient resource allocation and provides the data foundation that other modules require for decision-making.
 
